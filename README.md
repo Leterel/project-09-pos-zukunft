@@ -39,3 +39,13 @@ GitHub-Veröffentlichung freigegeben. Quellen: https://github.com/Leterel/projec
 Der eigene Quellcode ist seit dem Open-Source-Auftrag vom 02.11.2026 unter der
 MIT-Lizenz verfügbar; siehe LICENSE. Selbstbau, Anpassung und Weitergabe sind
 damit erlaubt. Optionaler bezahlter Support bleibt ein separates Angebot.
+
+## Dokumentationsabgleich (12.12.2026)
+
+**Repository-Zweck:** Projekt 09 · POS Zukunft — DIY-Kassenkonzept mit optionalem Support und lokalem UX-Prototyp. Keine echten Zahlungen oder bestätigte fiskalische Konformität.
+
+**Erfasste Sprachen:** Batchfile, JavaScript, HTML. Der Dateibaum enthält 22 Dateien. Dies ist eine Bestandsaufnahme, kein Build- oder Laufzeitnachweis.
+
+**Plattformen:** Die oben dokumentierten Ziele und Einschränkungen bleiben maßgeblich; keine pauschale Flutter-Migration oder zusätzliche Plattformfreigabe.
+
+**Website/Hosting:** Keine Homepage in den Repository-Metadaten eingetragen; bestehende Hosting-Angaben oben bleiben maßgeblich.
